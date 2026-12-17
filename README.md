@@ -14,7 +14,7 @@ creates for you.
 ## What you need
 
 - A Croon installation. [Install it](https://croon.dev/docs/installation) on
-  any PHP 8.3 hosting by FTP; a new, empty one is best.
+  any hosting with PHP 8.3 or later, by FTP; a new, empty one is best.
 - Node.js 22.17 or later, and pnpm (or npm). On a host whose builds use an
   older Node.js, set `NODE_VERSION` to `22.17` or later there.
 
